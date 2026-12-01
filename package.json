@@ -12,19 +12,19 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "prettier": "3.10.1",
     "smee-client": "^5.0.0"
   },
   "dependencies": {
-    "@fastify/middie": "^9.3.6",
+    "@fastify/middie": "^9.4.0",
     "@octokit/auth-app": "^8.3.1",
     "@octokit/core": "^7.0.8",
     "@octokit/webhooks": "^14.2.0",
-    "@sentry/node": "^11.12.0",
-    "better-sqlite3": "^13.1.1",
-    "cron": "^4.4.0",
+    "@sentry/node": "^11.20.0",
+    "better-sqlite3": "^13.2.0",
+    "cron": "^4.4.2",
     "dotenv": "^18.0.10",
     "fastify": "^5.12.8",
     "octokit": "^5.0.5"
