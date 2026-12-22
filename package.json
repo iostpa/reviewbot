@@ -14,7 +14,7 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "smee-client": "^5.0.0"
   },
   "dependencies": {
@@ -22,11 +22,11 @@
     "@octokit/auth-app": "^8.3.1",
     "@octokit/core": "^7.0.8",
     "@octokit/webhooks": "^14.4.0",
-    "@sentry/node": "^11.27.0",
+    "@sentry/node": "^11.28.0",
     "better-sqlite3": "^13.2.0",
-    "cron": "^4.4.2",
+    "cron": "^5.0.0",
     "dotenv": "^18.0.10",
-    "fastify": "^5.12.9",
+    "fastify": "^5.12.10",
     "octokit": "^5.0.7"
   },
   "allowScripts": {
